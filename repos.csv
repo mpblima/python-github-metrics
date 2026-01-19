@@ -1,0 +1,69 @@
+Nome do repo,MAC ID,Data do último commit,Autor do último commit
+anl-onpremises-criticaloverdue-plate,Não encontrado,2021-09-10T09:37:56Z,SAO-INFRASTRUCTURE
+anl-onpremises-criticaloververdue,Não encontrado,2021-09-10T09:38:00Z,SAO-INFRASTRUCTURE
+anl-onpremises-docsys-consumer,Não encontrado,2024-04-08T17:17:12Z,GitHub
+anl-onpremises-edim-dash,Não encontrado,2024-04-08T17:20:41Z,GitHub
+anl-onpremises-edim-core,Não encontrado,2024-04-08T17:19:32Z,GitHub
+anl-onpremises-edim-angular,Não encontrado,2023-10-17T12:09:01Z,santhosh-ramaswami-maersk
+anl-onpremises-edim-task,Não encontrado,2024-04-08T17:21:47Z,GitHub
+anl-onpremises-query-extractor,Não encontrado,2022-03-02T20:11:02Z,Thiago Santana
+anl-onpremises-partner,Não encontrado,2024-05-08T12:54:50Z,GitHub
+anl-onpremises-jit-capacity,Não encontrado,2024-04-08T17:26:58Z,GitHub
+anl-onpremises-jit-angular,Não encontrado,2023-10-17T12:14:10Z,santhosh-ramaswami-maersk
+anl-onpremises-e-cargo-loader,Não encontrado,2025-01-30T18:26:23Z,Daniel da Silva
+anl-onpremises-opentech-api-loader,Não encontrado,2024-01-15T11:13:13Z,GitHub
+anl-onpremises-land-cargo-position,Não encontrado,2025-05-09T12:23:15Z,GitHub
+anl-onpremises-vessel-position,Não encontrado,2025-03-06T20:17:41Z,Fabricio Macedo
+anl-onpremises-documentacao-pcab,Não encontrado,2024-04-07T17:52:33Z,GitHub
+anl-onpremises-event-hub,Não encontrado,2024-04-08T17:25:48Z,GitHub
+anl-onpremises-timeline,Não encontrado,2025-05-02T17:40:00Z,GitHub
+anl-onpremises-schedule-integration,Não encontrado,2025-05-02T17:37:51Z,GitHub
+anl-onpremises-masterfile,Não encontrado,2025-05-07T13:24:17Z,Isaac Leal
+anl-onpremises-remover-container-e-cargo,Não encontrado,2025-05-05T12:10:31Z,GitHub
+anl-onpremises-validar-notas-tms,Não encontrado,2025-05-02T17:41:39Z,GitHub
+anl-onpremises-monitoring-front,Não encontrado,2025-05-14T12:24:00Z,GitHub
+anl-onpremises-docsys-queue,Não encontrado,2024-04-08T17:29:17Z,GitHub
+anl-onpremises-cancelamentotms,Não encontrado,2025-05-06T20:23:47Z,GitHub
+anl-onpremises-docsys-integration,Não encontrado,2024-06-20T13:00:35Z,Isaac Leal
+anl-onpremises-docsys-tracking,Não encontrado,2024-04-08T17:37:53Z,GitHub
+anl-onpremises-e-cargo-processor,Não encontrado,2025-05-06T19:33:50Z,GitHub
+anl-onpremises-synchro-integration,Não encontrado,2024-11-05T12:42:52Z,GitHub
+anl-onpremises-dacs-integration,Não encontrado,2025-05-06T19:34:04Z,Marlos Souza
+anl-onpremises-queue-integration,Não encontrado,2025-05-05T18:20:28Z,GitHub
+anl-onpremises-retornotms,Não encontrado,2025-05-05T21:32:14Z,GitHub
+anl-onpremises-faturamentotms,Não encontrado,2025-05-05T14:06:33Z,GitHub
+anl-onpremises-npc-datamining,Não encontrado,2021-11-02T13:31:20Z,SAO-INFRASTRUCTURE
+anl-onpremises-marcon-to-npc,Não encontrado,2024-04-08T17:52:26Z,GitHub
+anl-onpremises-release-plate-processing,Não encontrado,2021-11-02T13:32:23Z,SAO-INFRASTRUCTURE
+anl-onpremises-custo-extra-backend,Não encontrado,2025-05-02T16:44:07Z,GitHub
+anl-onpremises-e-cargo-processor-wnd,Não encontrado,2024-04-08T17:41:27Z,GitHub
+anl-onpremises-ftp-guasti,Não encontrado,2024-04-08T17:23:08Z,GitHub
+anl-onpremises-e-cargo-processor-gollum,Não encontrado,2025-05-14T16:30:01Z,GitHub
+anl-onpremises-e-cargo-integration,Não encontrado,2025-05-06T19:42:30Z,GitHub
+anl-onpremises-integrador-rpa-portal-regulatory-affairs,Não encontrado,2025-05-09T17:10:10Z,GitHub
+anl-authorizer,Não encontrado,2025-05-06T13:10:54Z,GitHub
+anl-onpremises-regulatoryaffairs-copy-db,Não encontrado,2025-05-08T14:33:41Z,GitHub
+anl-gw-payment-jp-morgan,Não encontrado,2025-05-02T13:12:23Z,GitHub
+anl-pcab-calculo-servicos-adicionais,Não encontrado,2025-05-02T17:44:11Z,GitHub
+anl-integration-customer-to-layout-h6,Não encontrado,2025-05-12T19:51:22Z,GitHub
+anl-onpremises-integration-generate-h6-customer,Não encontrado,2025-05-12T19:16:43Z,GitHub
+anl-onpremises-mtms-emp-generate-dacs,Não encontrado,2025-05-06T14:49:52Z,GitHub
+anl-scancode-metrics-exporter,Não encontrado,2025-05-21T12:30:14Z,GitHub
+anl-api-loader-starconnect,Não encontrado,2025-05-05T17:17:18Z,GitHub
+anl-api-letterofprotest,Não encontrado,2025-05-13T18:18:13Z,GitHub
+anl-frontend-letterofprotest,Não encontrado,2025-05-12T17:10:53Z,GitHub
+anl-onpremises-e-cargo-integration-gollum,Não encontrado,2025-05-14T19:52:42Z,GitHub
+anl-msk-schedule-normalize,Não encontrado,2025-05-12T18:01:09Z,GitHub
+anl-msk-ecargo-xmlgenerator,Não encontrado,2025-05-02T21:03:39Z,GitHub
+anl-msk-equipment-ecargo,Não encontrado,2025-05-12T17:13:09Z,GitHub
+anl-msk-vessel-normalize,Não encontrado,2025-05-12T18:42:53Z,GitHub
+anl-msk-h6-to-synchro,Não encontrado,2025-05-02T19:57:15Z,GitHub
+anl-msk-localapps-xlsgenerator,Não encontrado,2025-05-13T15:59:20Z,GitHub
+anl-msk-booking-normalize,Não encontrado,2025-05-13T17:52:29Z,GitHub
+anl-onpremises-mtms-emp-dacs-monitoring,Não encontrado,2025-05-07T17:59:50Z,GitHub
+anl-onpremises-mtms-emp-generate-layout-dacs,Não encontrado,2025-05-26T14:44:29Z,GitHub
+anl-vendor-backend,Não encontrado,2025-04-28T19:37:27Z,GitHub
+anl-vendor-frontend,Não encontrado,2025-04-25T16:49:35Z,Lucas Almeida
+anl-vendor-ecargo-integration,Não encontrado,2025-04-02T12:07:16Z,GitHub
+anl-techopsdelivery-kpis,Não encontrado,2025-05-11T21:26:52Z,GitHub
+anl-msk-coastal-schedule-consumer,Não encontrado,2025-05-16T12:01:53Z,alimamaersk
